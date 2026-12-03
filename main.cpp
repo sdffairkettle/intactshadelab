@@ -29,20 +29,33 @@ void count_multiples() {
     (void)count;
 }
 
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
+void integer_power() {
+    int base = 2, exp = 8;
+    int power = 1;
+    for (int i = 0; i < exp; ++i) power *= base;
+    (void)power;
+}
+
 extern "C" int serene_canyon();
-extern "C" void frost_canyon();
-extern "C" void subtle_crescent();
-extern "C" void brisk_compass();
-extern "C" void serene_harbor();
+extern "C" void amber_vale();
+extern "C" void noble_vale();
+extern "C" void hidden_marble();
 
 int main() {
     power_of_two();
     sum_evens();
     xor_checksum();
     count_multiples();
-    frost_canyon();
-    subtle_crescent();
-    brisk_compass();
-    serene_harbor();
+    shift_left();
+    integer_power();
+    amber_vale();
+    noble_vale();
+    hidden_marble();
     return serene_canyon();
 }
